@@ -732,8 +732,8 @@ window.BANK["s1b3"] =
      "p": [
       "Mengadakan pameran replika alat batu di sekolah",
       "Mencuba membuat tembikar tradisional dalam bengkel",
-      "Mengejek cara hidup mereka yang dianggap mundur",
-      "Melupakan zaman itu kerana tiada tulisan"
+      "Mengumpul alat batu asli dari gua sebagai koleksi",
+      "Menulis bahawa mereka tidak mempunyai teknologi"
      ],
      "b": [
       0,

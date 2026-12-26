@@ -432,9 +432,9 @@ window.BANK["s1b21"] =
      "t": "Sebuah rumah tradisional berusia 100 tahun di kampung Aina akan dirobohkan. Cadangan manakah paling rasional untuk memeliharanya?",
      "p": [
       "Memohon bantuan Jabatan Warisan Negara dan mendokumentasikannya",
-      "Membiarkan rumah itu kerana ia milik orang lain",
-      "Mengambil kayunya untuk dijual kepada pengumpul barang antik",
-      "Melukis grafiti pada dindingnya supaya rumah itu terkenal"
+      "Membina replika yang lebih moden di tapak yang sama",
+      "Memindahkan perabotnya ke muzium dan merobohkan rumahnya",
+      "Mengambil gambarnya sahaja, kemudian rumah itu dirobohkan"
      ],
      "b": 0,
      "u": "Jabatan Warisan Negara mempunyai kuasa dan kepakaran untuk melindungi warisan. Dokumentasi pula merekod rumah itu walaupun ia tidak dapat diselamatkan."
@@ -446,7 +446,7 @@ window.BANK["s1b21"] =
       "Meminta warga emas menulis buku seorang diri tanpa bantuan",
       "Merakam temu bual dengan warga emas dan menyimpannya dalam arkib sekolah",
       "Menunggu sehingga ada pengkaji dari universiti yang datang",
-      "Meneka cerita mereka berdasarkan beberapa keping gambar lama"
+      "Menulis cerita mereka berdasarkan ingatan murid selepas lawatan"
      ],
      "b": 1,
      "u": "Rakaman temu bual ialah sumber lisan yang boleh disimpan dan dirujuk oleh generasi akan datang."
@@ -455,10 +455,10 @@ window.BANK["s1b21"] =
      "j": "pilih",
      "t": "Mengapakah menghargai masa penting dalam kehidupan seharian seorang murid?",
      "p": [
-      "Masa boleh disimpan untuk digunakan semula pada tahun hadapan",
+      "Masa yang terbuang sentiasa boleh diganti pada hari yang lain",
       "Masa hanya penting kepada ahli sejarah yang mengkaji peristiwa",
       "Masa yang berlalu tidak dapat diulang, jadi perlu diurus dengan bijak",
-      "Masa tidak memberi apa-apa kesan kepada kejayaan seseorang"
+      "Masa yang panjang menjamin kejayaan walaupun tanpa usaha"
      ],
      "b": 2,
      "u": "Sejarah mengajar bahawa masa lalu tidak boleh diulang. Menghargai masa membantu murid merancang dan berjaya."
@@ -468,8 +468,8 @@ window.BANK["s1b21"] =
      "t": "Antara idea berikut, yang manakah menggunakan ilmu sejarah untuk menyelesaikan masalah semasa?",
      "p": [
       "Menghafal tarikh semua banjir besar untuk menjawab peperiksaan",
-      "Melukis gambar banjir yang menarik untuk dijadikan hiasan kelas",
-      "Melupakan peristiwa banjir lama supaya penduduk tidak bersedih",
+      "Menyusun senarai banjir lama untuk dipamerkan di papan kenyataan",
+      "Membandingkan kedalaman banjir lama tanpa mengkaji puncanya",
       "Mengkaji punca banjir besar masa lalu untuk merancang langkah pencegahan"
      ],
      "b": 3,
@@ -481,22 +481,22 @@ window.BANK["s1b21"] =
      "p": [
       "Melawat muzium dan menghormati peraturannya",
       "Menyertai persatuan sejarah sekolah",
-      "Mengukir nama sendiri pada dinding kota lama",
-      "Membawa pulang serpihan artifak dari tapak sejarah"
+      "Menyentuh artifak di muzium untuk merasai permukaannya",
+      "Menyimpan artifak yang ditemui di rumah supaya selamat"
      ],
      "b": [
       0,
       1
      ],
-     "u": "Melawat muzium dengan hormat dan menyertai persatuan sejarah menyokong pemeliharaan. Mengukir nama dan mengambil artifak merosakkan warisan."
+     "u": "Melawat muzium dengan hormat dan menyertai persatuan sejarah menyokong pemeliharaan. Minyak pada tangan merosakkan artifak, dan artifak yang ditemui mesti dilaporkan kepada muzium."
     },
     {
      "j": "pilih",
      "t": "Sekolah awak mahu memperingati sejarah penubuhannya. Idea manakah paling berasas?",
      "p": [
       "Menyediakan sudut sejarah dengan dokumen, gambar dan temu bual bekas guru",
-      "Menukar nama sekolah kepada nama yang lebih moden dan menarik",
-      "Membuang gambar lama supaya sekolah kelihatan lebih baharu",
+      "Menulis sejarah sekolah berdasarkan cerita seorang murid sahaja",
+      "Menggunakan sejarah sekolah lain yang sama usianya",
       "Membuat poster yang cantik tanpa menyemak fakta penubuhan sekolah"
      ],
      "b": 0,
@@ -506,9 +506,9 @@ window.BANK["s1b21"] =
      "j": "pilih",
      "t": "Kenapakah sesuatu idea memelihara warisan perlu berasaskan fakta sejarah?",
      "p": [
-      "Supaya idea itu kelihatan lebih panjang dan hebat",
+      "Supaya idea itu diterima tanpa perlu disemak lagi",
       "Supaya maklumat yang diwariskan tepat",
-      "Supaya kos pelaksanaannya menjadi lebih tinggi lagi",
+      "Supaya semua orang mempunyai tafsiran yang sama",
       "Supaya idea itu tidak perlu dibincangkan dengan sesiapa"
      ],
      "b": 1,
@@ -518,8 +518,8 @@ window.BANK["s1b21"] =
      "j": "pilih",
      "t": "Seorang rakan berkata, \"Sejarah tidak berguna kerana semuanya sudah berlalu.\" Jawapan manakah paling rasional?",
      "p": [
-      "Untuk lulus peperiksaan",
-      "Betul, kita patut melupakan masa lalu dan bergerak ke depan",
+      "Sejarah hanya berguna untuk peperiksaan",
+      "Betul, hanya peristiwa semasa boleh mengajar kita",
       "Sejarah membantu kita merancang masa depan",
       "Sejarah penting kepada orang tua yang mengalaminya"
      ],

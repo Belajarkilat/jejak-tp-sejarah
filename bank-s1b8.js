@@ -695,9 +695,9 @@ window.BANK["s1b8"] =
      "t": "Kelas anda perlu membuat keputusan tentang projek amal. Berdasarkan amalan syura, idea manakah paling berasas?",
      "p": [
       "Ketua membuat keputusan seorang diri",
-      "Mengikut pendapat murid paling kaya",
+      "Mengikut pendapat murid paling lantang",
       "Bermesyuarat dan mendengar pendapat",
-      "Menangguhkan keputusan selama-lamanya"
+      "Meminta kelas lain membuat keputusan"
      ],
      "b": 2,
      "u": "Syura menuntut perbincangan dan mendengar pendapat sebelum membuat keputusan."
@@ -720,8 +720,8 @@ window.BANK["s1b8"] =
      "p": [
       "Amanah",
       "Bermesyuarat",
-      "Mementingkan diri",
-      "Pilih kasih"
+      "Memutuskan sendiri",
+      "Mengutamakan rakan"
      ],
      "b": [
       0,
@@ -747,7 +747,7 @@ window.BANK["s1b8"] =
      "p": [
       "Melarang murid membaca buku asing",
       "Kelab penyelidikan murid",
-      "Menutup perpustakaan",
+      "Menghadkan perpustakaan kepada pengawas",
       "Menghafal tanpa memahami"
      ],
      "b": 1,
@@ -769,7 +769,7 @@ window.BANK["s1b8"] =
      "j": "pilih",
      "t": "Mengapakah nilai murni sejagat dalam Islam penting untuk memantapkan jati diri negara?",
      "p": [
-      "Ia memecahbelahkan rakyat",
+      "Ia menggantikan undang-undang",
       "Ia hanya untuk satu kaum",
       "Ia tidak berkaitan dengan negara",
       "Ia membentuk rakyat berakhlak"

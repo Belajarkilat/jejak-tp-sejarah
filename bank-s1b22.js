@@ -436,8 +436,8 @@ window.BANK["s1b22"] =
      "j": "pilih",
      "t": "Kampung nelayan di tepi pantai semakin terhakis akibat ombak dan kenaikan aras laut. Idea manakah paling rasional?",
      "p": [
-      "Menebang pokok di pantai supaya pemandangan luas",
-      "Membuang sampah ke laut untuk menimbus pantai",
+      "Mengambil pasir pantai untuk meninggikan jalan",
+      "Membina rumah batu lebih dekat dengan laut",
       "Membiarkan sahaja kerana ia proses semula jadi",
       "Menanam semula pokok bakau di sepanjang pantai"
      ],
@@ -449,9 +449,9 @@ window.BANK["s1b22"] =
      "t": "Sekolah awak mahu mengurangkan sumbangan kepada pemanasan global. Idea manakah paling mudah dilaksanakan oleh murid?",
      "p": [
       "Menutup suis apabila kelas kosong",
-      "Membina empangan hidroelektrik di sekolah",
-      "Menghentikan semua kenderaan di negara ini",
-      "Memindahkan sekolah ke kawasan kutub"
+      "Memasang lebih banyak penyaman udara di kelas",
+      "Membakar daun kering di kawasan sekolah",
+      "Membuka tingkap ketika penyaman udara dipasang"
      ],
      "b": 0,
      "u": "Menjimatkan elektrik ialah langkah kecil yang boleh dilakukan setiap hari dan mengurangkan pembakaran bahan api."
@@ -463,7 +463,7 @@ window.BANK["s1b22"] =
       "Menghafal nama semua pulau tanpa memahaminya",
       "Membina peta daratan sebelum dan selepas tenggelam",
       "Menyalin nota dari buku teks sebanyak tiga kali",
-      "Menonton filem fiksyen tentang dinosaur"
+      "Melukis peta Asia Tenggara hari ini sahaja"
      ],
      "b": 1,
      "u": "Model sebelum dan selepas membantu murid melihat sendiri bagaimana aras laut mengubah peta Asia Tenggara."
@@ -487,7 +487,7 @@ window.BANK["s1b22"] =
      "j": "pilih",
      "t": "Mengapakah idea memulihara alam sekitar perlu berasaskan fakta sains dan sejarah?",
      "p": [
-      "Supaya idea itu lebih mahal",
+      "Supaya hasilnya dapat dilihat serta-merta",
       "Supaya hanya pakar yang boleh melaksanakannya",
       "Supaya tindakan itu berkesan",
       "Supaya tidak perlu melibatkan masyarakat"
@@ -512,8 +512,8 @@ window.BANK["s1b22"] =
      "t": "Kawasan tanah tinggi di daerah awak sering mengalami tanah runtuh selepas hutan ditebang. Idea manakah paling berasas?",
      "p": [
       "Menanam semula pokok di cerun bukit",
-      "Membina lebih banyak rumah di cerun bukit",
-      "Menyimbah simen di seluruh bukit",
+      "Membersihkan semua tumbuhan di cerun bukit",
+      "Mengorek kaki bukit supaya air cepat mengalir",
       "Mengabaikan masalah itu kerana jarang berlaku"
      ],
      "b": 0,

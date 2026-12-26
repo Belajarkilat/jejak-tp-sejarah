@@ -433,9 +433,9 @@ window.BANK["s1b25"] =
      "t": "Murid daripada keluarga kurang berada sukar mendapat buku rujukan. Idea manakah paling berasas?",
      "p": [
       "Program pinjaman buku",
-      "Menghentikan penggunaan buku",
-      "Hanya murid kaya dibenarkan belajar",
-      "Menaikkan harga buku"
+      "Meminta mereka membeli buku terpakai",
+      "Memberi buku kepada murid terbaik sahaja",
+      "Menunggu sehingga harga buku turun"
      ],
      "b": 0,
      "u": "Perpustakaan mini memastikan semua murid mendapat akses kepada ilmu, menangani kelemahan yang dilihat dalam sistem China."
@@ -444,7 +444,7 @@ window.BANK["s1b25"] =
      "j": "pilih",
      "t": "Sekolah awak mahu memilih wakil pertandingan secara adil. Idea manakah mencerminkan prinsip merit?",
      "p": [
-      "Memilih anak guru",
+      "Memilih murid paling senior",
       "Ujian pemilihan terbuka",
       "Memilih murid paling popular",
       "Memilih secara cabutan"
@@ -482,8 +482,8 @@ window.BANK["s1b25"] =
      "p": [
       "Pilihan raya dengan undi rahsia oleh murid",
       "Pengetua melantik tanpa berbincang",
-      "Ketua dipilih berdasarkan saiz badan",
-      "Ketua dipilih oleh seorang murid"
+      "Ketua lama menamakan penggantinya sendiri",
+      "Guru disiplin memilih murid paling berani"
      ],
      "b": 0,
      "u": "Undi rahsia memberi setiap murid hak memilih tanpa tekanan, iaitu asas demokrasi."

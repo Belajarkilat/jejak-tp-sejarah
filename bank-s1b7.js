@@ -694,10 +694,10 @@ window.BANK["s1b7"] =
      "j": "pilih",
      "t": "Murid daripada keluarga kurang berada sukar mendapat buku rujukan. Idea manakah paling berasas?",
      "p": [
-      "Menghentikan penggunaan buku",
-      "Hanya murid kaya dibenarkan belajar",
+      "Meminta mereka membeli buku terpakai",
+      "Memberi buku kepada murid terbaik sahaja",
       "Program pinjaman buku",
-      "Menaikkan harga buku"
+      "Menunggu sehingga harga buku turun"
      ],
      "b": 2,
      "u": "Perpustakaan mini memastikan semua murid mendapat akses kepada ilmu, menangani kelemahan yang dilihat dalam sistem China."
@@ -706,7 +706,7 @@ window.BANK["s1b7"] =
      "j": "pilih",
      "t": "Sekolah anda mahu memilih wakil pertandingan secara adil. Idea manakah mencerminkan prinsip merit?",
      "p": [
-      "Memilih anak guru",
+      "Memilih murid paling senior",
       "Memilih murid paling popular",
       "Memilih secara cabutan",
       "Ujian pemilihan terbuka"
@@ -769,7 +769,7 @@ window.BANK["s1b7"] =
      "j": "pilih",
      "t": "Mengapakah idea untuk menambah baik sistem pendidikan perlu berasaskan pengalaman sejarah?",
      "p": [
-      "Supaya idea itu lebih mahal",
+      "Supaya hasilnya dapat dilihat serta-merta",
       "Supaya hanya pakar sejarah terlibat",
       "Supaya tidak perlu berubah",
       "Supaya kesilapan tidak berulang"

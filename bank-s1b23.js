@@ -468,8 +468,8 @@ window.BANK["s1b23"] =
      "p": [
       "Mengadakan pameran replika alat batu di sekolah",
       "Mencuba membuat tembikar tradisional dalam bengkel",
-      "Mengejek cara hidup mereka yang dianggap mundur",
-      "Melupakan zaman itu kerana tiada tulisan"
+      "Mengumpul alat batu asli dari gua sebagai koleksi",
+      "Menulis bahawa mereka tidak mempunyai teknologi"
      ],
      "b": [
       0,
@@ -519,7 +519,7 @@ window.BANK["s1b23"] =
      "p": [
       "Membeli bekas plastik siap di kedai alat tulis",
       "Mengambil serpihan tembikar asli dari tapak arkeologi",
-      "Memecahkan pasu lama dan membiarkannya begitu sahaja",
+      "Menampal gambar tembikar pada botol plastik terpakai",
       "Membentuk tanah liat dan menghiasnya dengan corak tali"
      ],
      "b": 3,
@@ -530,8 +530,8 @@ window.BANK["s1b23"] =
      "t": "Mengapakah kita tidak boleh menggunakan artifak asli untuk projek kreatif di sekolah?",
      "p": [
       "Artifak asli ialah bukti sejarah yang tidak boleh diganti",
-      "Artifak asli terlalu murah untuk dijadikan bahan projek",
-      "Artifak asli hanya boleh digunakan oleh murid sekolah rendah",
+      "Artifak asli sukar dihias kerana permukaannya sudah rosak",
+      "Artifak asli hanya boleh disentuh oleh pemilik tanah tapak itu",
       "Artifak asli tidak mempunyai apa-apa maklumat yang berguna"
      ],
      "b": 0,

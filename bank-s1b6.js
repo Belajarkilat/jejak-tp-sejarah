@@ -700,8 +700,8 @@ window.BANK["s1b6"] =
      "p": [
       "Pengetua melantik tanpa berbincang",
       "Pilihan raya dengan undi rahsia oleh murid",
-      "Ketua dipilih berdasarkan saiz badan",
-      "Ketua dipilih oleh seorang murid"
+      "Ketua lama menamakan penggantinya sendiri",
+      "Guru disiplin memilih murid paling berani"
      ],
      "b": 1,
      "u": "Undi rahsia memberi setiap murid hak memilih tanpa tekanan, iaitu asas demokrasi."

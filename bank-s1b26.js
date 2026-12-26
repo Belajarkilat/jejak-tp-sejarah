@@ -436,8 +436,8 @@ window.BANK["s1b26"] =
      "p": [
       "Bermesyuarat dan mendengar pendapat",
       "Ketua membuat keputusan seorang diri",
-      "Mengikut pendapat murid paling kaya",
-      "Menangguhkan keputusan selama-lamanya"
+      "Mengikut pendapat murid paling lantang",
+      "Meminta kelas lain membuat keputusan"
      ],
      "b": 0,
      "u": "Syura menuntut perbincangan dan mendengar pendapat sebelum membuat keputusan."
@@ -460,8 +460,8 @@ window.BANK["s1b26"] =
      "p": [
       "Amanah",
       "Bermesyuarat",
-      "Mementingkan diri",
-      "Pilih kasih"
+      "Memutuskan sendiri",
+      "Mengutamakan rakan"
      ],
      "b": [
       0,
@@ -486,7 +486,7 @@ window.BANK["s1b26"] =
      "t": "Bagaimanakah semangat Baitulhikmah boleh dihidupkan di sekolah?",
      "p": [
       "Melarang murid membaca buku asing",
-      "Menutup perpustakaan",
+      "Menghadkan perpustakaan kepada pengawas",
       "Menghafal tanpa memahami",
       "Kelab penyelidikan murid"
      ],
@@ -509,7 +509,7 @@ window.BANK["s1b26"] =
      "j": "pilih",
      "t": "Mengapakah nilai murni sejagat dalam Islam penting untuk memantapkan jati diri negara?",
      "p": [
-      "Ia memecahbelahkan rakyat",
+      "Ia menggantikan undang-undang",
       "Ia membentuk rakyat berakhlak",
       "Ia hanya untuk satu kaum",
       "Ia tidak berkaitan dengan negara"
