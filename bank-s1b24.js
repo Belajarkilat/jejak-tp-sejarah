@@ -233,7 +233,7 @@ window.BANK["s1b24"] =
      "p": [
       "Kawasannya bebas daripada banjir",
       "Sungai menghalang perdagangan",
-      "Penduduk tidak perlu bekerja",
+      "Kawasannya banyak besi",
       "Tanahnya subur dan berair"
      ],
      "b": 3,
@@ -349,7 +349,7 @@ window.BANK["s1b24"] =
      "j": "pilih",
      "t": "Sistem saliran Mohenjo-daro sering dipuji. Pada pendapat awak, mengapa?",
      "p": [
-      "Ia menjadikan bandar lebih cantik",
+      "Ia menahan serangan",
       "Ia menjaga kesihatan penduduk",
       "Ia menyimpan emas diraja",
       "Ia digunakan untuk upacara perang"
@@ -397,10 +397,10 @@ window.BANK["s1b24"] =
      "j": "pilih",
      "t": "Mengapakah sistem rekod bertulis masih penting dalam organisasi hari ini?",
      "p": [
-      "Supaya kertas dapat dihabiskan",
+      "Supaya ketua sahaja tahu",
       "Supaya keputusan boleh disemak semula",
       "Supaya mesyuarat menjadi lebih panjang",
-      "Supaya ketua tidak perlu bercakap"
+      "Supaya keputusan tidak dipinda"
      ],
      "b": 1,
      "u": "Rekod bertulis membolehkan keputusan dirujuk, disemak dan dipertanggungjawabkan, sama seperti dalam tamadun awal."
@@ -472,7 +472,7 @@ window.BANK["s1b24"] =
      "t": "Kanun Hammurabi mengenakan hukuman berbeza mengikut golongan sosial. Penilaian manakah paling adil?",
      "p": [
       "Ia sempurna dan patut digunakan hari ini",
-      "Ia tidak memberi apa-apa sumbangan",
+      "Ia tidak berbeza daripada adat tidak bertulis",
       "Maju pada zamannya, tetapi kurang adil",
       "Ia lebih adil daripada undang-undang moden"
      ],
@@ -484,7 +484,7 @@ window.BANK["s1b24"] =
      "t": "Banjir Sungai Huang He sering memusnahkan kampung sehingga digelar \"kesedihan China\". Bagaimanakah fakta ini dinilai?",
      "p": [
       "Sungai hanya membawa keburukan",
-      "Sungai tidak penting kepada tamadun China",
+      "Sungai hanya berguna untuk pengangkutan",
       "Banjir menjadikan tanah tidak subur",
       "Sungai membawa kesuburan dan juga bencana"
      ],
@@ -498,7 +498,7 @@ window.BANK["s1b24"] =
       "Kurang tepat, kerana nilai dan keadilan juga penting",
       "Tepat, kerana bangunan tinggi menunjukkan kemajuan",
       "Tepat, kerana Islam hanya menilai bangunan",
-      "Kurang tepat, kerana tamadun tidak mempunyai bangunan"
+      "Kurang tepat, kerana hanya kekuatan tentera yang penting"
      ],
      "b": 0,
      "u": "Bangunan hanya satu aspek kebendaan. Pandangan menyeluruh turut menilai nilai, ilmu dan keadilan."
@@ -509,7 +509,7 @@ window.BANK["s1b24"] =
      "p": [
       "Ia sempurna tanpa sebarang kelemahan",
       "Ia maju, tetapi masih ada perhambaan",
-      "Ia tidak memberi apa-apa sumbangan",
+      "Ia maju dan adil kepada semua",
       "Ia lebih mundur daripada zaman Paleolitik"
      ],
      "b": 1,

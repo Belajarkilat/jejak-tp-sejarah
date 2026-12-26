@@ -377,7 +377,7 @@ window.BANK["s1b7"] =
      "j": "pilih",
      "t": "Penciptaan kertas pada zaman Han membantu pendidikan kerana:",
      "p": [
-      "Murid tidak perlu membaca lagi",
+      "Semua rakyat pandai membaca",
       "Guru tidak diperlukan",
       "Kitab klasik dihapuskan",
       "Buku lebih murah dihasilkan"
@@ -470,7 +470,7 @@ window.BANK["s1b7"] =
      "p": [
       "Pemilihan berdasarkan kebolehan, bukan keturunan",
       "Hanya keluarga diraja boleh menduduki peperiksaan",
-      "Peperiksaan itu tidak mempunyai soalan",
+      "Calon dicadangkan oleh tuan tanah",
       "Calon dipilih secara rawak"
      ],
      "b": 0,
@@ -544,7 +544,7 @@ window.BANK["s1b7"] =
     "j": "pilih",
     "t": "Berdasarkan Petikan 1, kesimpulan manakah PALING tepat?",
     "p": [
-     "India dan China tidak mempunyai pemerintah",
+     "India dan China diperintah oleh dinasti sama",
      "India: perluasan kuasa, China: pendidikan",
      "China meluaskan kuasa melalui gajah perang",
      "India memilih pegawai melalui peperiksaan"
@@ -747,7 +747,7 @@ window.BANK["s1b7"] =
      "p": [
       "Pemerintah boleh membuat segalanya sendiri",
       "Semua pihak perlu bekerja bersama",
-      "Rakyat tidak perlu terlibat",
+      "Tentera sahaja yang membina tamadun",
       "Kerjasama melemahkan empayar"
      ],
      "b": 1,

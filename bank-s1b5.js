@@ -592,7 +592,7 @@ window.BANK["s1b5"] =
      "p": [
       "Ia sempurna dan patut digunakan hari ini",
       "Maju pada zamannya, tetapi kurang adil",
-      "Ia tidak memberi apa-apa sumbangan",
+      "Ia tidak berbeza daripada adat tidak bertulis",
       "Ia lebih adil daripada undang-undang moden"
      ],
      "b": 1,
@@ -629,7 +629,7 @@ window.BANK["s1b5"] =
      "j": "pilih",
      "t": "Sistem saliran Mohenjo-daro sering dipuji. Pada pendapat anda, mengapa?",
      "p": [
-      "Ia menjadikan bandar lebih cantik",
+      "Ia menahan serangan",
       "Ia menyimpan emas diraja",
       "Ia digunakan untuk upacara perang",
       "Ia menjaga kesihatan penduduk"
@@ -643,7 +643,7 @@ window.BANK["s1b5"] =
      "p": [
       "Sungai membawa kesuburan dan juga bencana",
       "Sungai hanya membawa keburukan",
-      "Sungai tidak penting kepada tamadun China",
+      "Sungai hanya berguna untuk pengangkutan",
       "Banjir menjadikan tanah tidak subur"
      ],
      "b": 0,

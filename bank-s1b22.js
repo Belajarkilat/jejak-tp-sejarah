@@ -279,7 +279,7 @@ window.BANK["s1b22"] =
       "Untuk bertahan dalam suhu sejuk",
       "Untuk berenang lebih laju di dalam laut",
       "Untuk bersembunyi di hutan tropika",
-      "Untuk menarik perhatian manusia"
+      "Untuk menyamar di kawasan berpasir"
      ],
      "b": 0,
      "u": "Bulu tebal dan lapisan lemak mengekalkan haba badan dalam iklim yang sangat sejuk."
@@ -460,7 +460,7 @@ window.BANK["s1b22"] =
      "j": "pilih",
      "t": "Bagaimanakah pengetahuan tentang Pentas Sunda boleh dijadikan bahan pendidikan yang menarik?",
      "p": [
-      "Menghafal nama semua pulau tanpa memahaminya",
+      "Menyenaraikan nama semua pulau di Asia Tenggara",
       "Membina peta daratan sebelum dan selepas tenggelam",
       "Menyalin nota dari buku teks sebanyak tiga kali",
       "Melukis peta Asia Tenggara hari ini sahaja"
@@ -490,7 +490,7 @@ window.BANK["s1b22"] =
       "Supaya hasilnya dapat dilihat serta-merta",
       "Supaya hanya pakar yang boleh melaksanakannya",
       "Supaya tindakan itu berkesan",
-      "Supaya tidak perlu melibatkan masyarakat"
+      "Supaya semua kerja diserahkan kepada pakar"
      ],
      "b": 2,
      "u": "Fakta menunjukkan punca sebenar masalah, jadi tindakan yang dirancang lebih tepat dan berkesan."

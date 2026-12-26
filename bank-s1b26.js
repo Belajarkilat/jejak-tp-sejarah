@@ -195,7 +195,7 @@ window.BANK["s1b26"] =
       "Dikuasai oleh satu kabilah",
       "Bebas daripada riba",
       "Mengenakan cukai yang tinggi",
-      "Hanya dibuka kepada orang kaya"
+      "Dibuka pada bulan haji sahaja"
      ],
      "b": 1,
      "u": "Pasar Madinah diurus berdasarkan prinsip jujur, adil dan bebas riba."
@@ -319,7 +319,7 @@ window.BANK["s1b26"] =
      "j": "pilih",
      "t": "Berdasarkan Petikan 1, apakah hubungan antara galakan khalifah dengan perkembangan ilmu?",
      "p": [
-      "Khalifah melarang penyelidikan",
+      "Khalifah menghadkan ilmu kepada istana",
       "Sokongan pemerintah mempercepatnya",
       "Ilmu berkembang tanpa sebarang sokongan",
       "Sokongan pemerintah melambatkan ilmu"
@@ -344,7 +344,7 @@ window.BANK["s1b26"] =
      "t": "Sistem zakat memberi kesan sosial kerana:",
      "p": [
       "Orang miskin semakin miskin",
-      "Golongan kaya dikecualikan",
+      "Semua orang membayar jumlah sama",
       "Negara tidak memerlukan hasil",
       "Jurang kaya dan miskin berkurang"
      ],
@@ -449,7 +449,7 @@ window.BANK["s1b26"] =
       "Mengutamakan satu kumpulan sahaja",
       "Menghormati hak setiap kumpulan",
       "Mengasingkan murid mengikut kaum",
-      "Melarang perbincangan tentang budaya"
+      "Menyeragamkan budaya semua murid"
      ],
      "b": 1,
      "u": "Piagam Madinah menghormati hak setiap kumpulan. Nilai ini memupuk perpaduan dalam masyarakat majmuk."
@@ -485,7 +485,7 @@ window.BANK["s1b26"] =
      "j": "pilih",
      "t": "Bagaimanakah semangat Baitulhikmah boleh dihidupkan di sekolah?",
      "p": [
-      "Melarang murid membaca buku asing",
+      "Membaca karya tempatan sahaja",
       "Menghadkan perpustakaan kepada pengawas",
       "Menghafal tanpa memahami",
       "Kelab penyelidikan murid"
@@ -512,7 +512,7 @@ window.BANK["s1b26"] =
       "Ia menggantikan undang-undang",
       "Ia membentuk rakyat berakhlak",
       "Ia hanya untuk satu kaum",
-      "Ia tidak berkaitan dengan negara"
+      "Ia menambah hasil cukai negara"
      ],
      "b": 1,
      "u": "Nilai seperti adil, amanah dan hormat-menghormati membentuk rakyat yang berakhlak dan memperkukuh perpaduan."

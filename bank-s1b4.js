@@ -367,7 +367,7 @@ window.BANK["s1b4"] =
       "Kawasannya bebas daripada banjir",
       "Sungai menghalang perdagangan",
       "Tanahnya subur dan berair",
-      "Penduduk tidak perlu bekerja"
+      "Kawasannya banyak besi"
      ],
      "b": 2,
      "u": "Lembah sungai menyediakan tanah subur dan air untuk pertanian, minuman dan pengangkutan."
@@ -595,7 +595,7 @@ window.BANK["s1b4"] =
       "Kurang tepat, kerana nilai dan keadilan juga penting",
       "Tepat, kerana bangunan tinggi menunjukkan kemajuan",
       "Tepat, kerana Islam hanya menilai bangunan",
-      "Kurang tepat, kerana tamadun tidak mempunyai bangunan"
+      "Kurang tepat, kerana hanya kekuatan tentera yang penting"
      ],
      "b": 0,
      "u": "Bangunan hanya satu aspek kebendaan. Pandangan menyeluruh turut menilai nilai, ilmu dan keadilan."
@@ -621,7 +621,7 @@ window.BANK["s1b4"] =
      "p": [
       "Ia sempurna tanpa sebarang kelemahan",
       "Ia maju, tetapi masih ada perhambaan",
-      "Ia tidak memberi apa-apa sumbangan",
+      "Ia maju dan adil kepada semua",
       "Ia lebih mundur daripada zaman Paleolitik"
      ],
      "b": 1,
@@ -756,10 +756,10 @@ window.BANK["s1b4"] =
      "j": "pilih",
      "t": "Mengapakah sistem rekod bertulis masih penting dalam organisasi hari ini?",
      "p": [
-      "Supaya kertas dapat dihabiskan",
+      "Supaya ketua sahaja tahu",
       "Supaya mesyuarat menjadi lebih panjang",
       "Supaya keputusan boleh disemak semula",
-      "Supaya ketua tidak perlu bercakap"
+      "Supaya keputusan tidak dipinda"
      ],
      "b": 2,
      "u": "Rekod bertulis membolehkan keputusan dirujuk, disemak dan dipertanggungjawabkan, sama seperti dalam tamadun awal."

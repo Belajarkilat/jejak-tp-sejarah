@@ -202,7 +202,7 @@ window.BANK["s1b23"] =
      "p": [
       "Lebih kasar dan lebih berat",
       "Diperbuat daripada besi tempa",
-      "Tidak mempunyai hulu kayu",
+      "Dibuat dengan memecahkan batu sahaja",
       "Diasah licin"
      ],
      "b": 3,
@@ -263,7 +263,7 @@ window.BANK["s1b23"] =
       "Lebih tajam dan tahan lama",
       "Lebih mudah pecah apabila jatuh",
       "Boleh dipungut terus di tepi sungai",
-      "Tidak perlu dibuat oleh manusia"
+      "Lebih ringan daripada kayu"
      ],
      "b": 0,
      "u": "Alat besi memudahkan kerja menebang pokok dan membersihkan tanah."
@@ -351,7 +351,7 @@ window.BANK["s1b23"] =
      "j": "pilih",
      "t": "Perbezaan utama antara alat prasejarah dengan alat masa ini ialah:",
      "p": [
-      "Alat prasejarah tidak mempunyai fungsi",
+      "Alat prasejarah digunakan untuk hiasan",
       "Bahan dan teknologi pembuatannya",
       "Alat masa ini tidak diperlukan manusia",
       "Alat prasejarah dibuat dengan mesin"
@@ -455,7 +455,7 @@ window.BANK["s1b23"] =
      "t": "Penduduk kampung menemui serpihan tembikar lama ketika membajak tanah. Apakah tindakan terbaik?",
      "p": [
       "Menjual serpihan itu dalam talian",
-      "Membuang serpihan itu ke dalam sungai",
+      "Mencantumkan sendiri serpihan itu dengan gam",
       "Menyimpannya di rumah tanpa memberitahu sesiapa",
       "Melaporkannya kepada muzium"
      ],
@@ -484,7 +484,7 @@ window.BANK["s1b23"] =
       "Menggunakan sumber alam dengan bijak",
       "Mengambil sumber alam sebanyak mungkin",
       "Bergantung sepenuhnya pada barang import",
-      "Membuang barang yang masih boleh digunakan"
+      "Mengelak daripada menggunakan sumber alam"
      ],
      "b": 0,
      "u": "Mereka memanfaatkan sumber alam dengan bijak. Kita juga patut menggunakan sumber alam secara berhemah dan bersyukur."
@@ -495,7 +495,7 @@ window.BANK["s1b23"] =
      "p": [
       "Mengumpul artifak sebenar dari tapak berhampiran",
       "Replika dengan maklumat yang disemak",
-      "Meletakkan gambar daripada filem fantasi",
+      "Menyalin label daripada laman web tanpa sumber",
       "Menulis label tanpa menyemak fakta"
      ],
      "b": 1,
@@ -508,7 +508,7 @@ window.BANK["s1b23"] =
       "Wajar, kerana gua tempat yang sejuk",
       "Wajar, kerana lebih ramai orang akan datang",
       "Kurang wajar, kerana bukti arkeologi boleh rosak",
-      "Kurang wajar, kerana gua terlalu gelap"
+      "Kurang wajar, kerana gua jauh dari bandar"
      ],
      "b": 2,
      "u": "Unggun api, sampah dan pijakan boleh merosakkan lapisan tanah dan lukisan yang menyimpan bukti sejarah."
@@ -532,7 +532,7 @@ window.BANK["s1b23"] =
       "Artifak asli ialah bukti sejarah yang tidak boleh diganti",
       "Artifak asli sukar dihias kerana permukaannya sudah rosak",
       "Artifak asli hanya boleh disentuh oleh pemilik tanah tapak itu",
-      "Artifak asli tidak mempunyai apa-apa maklumat yang berguna"
+      "Artifak asli lebih rendah nilainya daripada replika di muzium"
      ],
      "b": 0,
      "u": "Gunakan replika. Artifak asli perlu diserahkan kepada pihak muzium atau warisan."

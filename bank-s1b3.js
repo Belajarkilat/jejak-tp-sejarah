@@ -221,7 +221,7 @@ window.BANK["s1b3"] =
       "Diasah licin",
       "Lebih kasar dan lebih berat",
       "Diperbuat daripada besi tempa",
-      "Tidak mempunyai hulu kayu"
+      "Dibuat dengan memecahkan batu sahaja"
      ],
      "b": 0,
      "u": "Alat Neolitik seperti beliung diasah licin. Alat Paleolitik pula kasar kerana hanya dipecahkan atau diketuk."
@@ -720,7 +720,7 @@ window.BANK["s1b3"] =
      "p": [
       "Melaporkannya kepada muzium",
       "Menjual serpihan itu dalam talian",
-      "Membuang serpihan itu ke dalam sungai",
+      "Mencantumkan sendiri serpihan itu dengan gam",
       "Menyimpannya di rumah tanpa memberitahu sesiapa"
      ],
      "b": 0,
@@ -748,7 +748,7 @@ window.BANK["s1b3"] =
       "Mengambil sumber alam sebanyak mungkin",
       "Menggunakan sumber alam dengan bijak",
       "Bergantung sepenuhnya pada barang import",
-      "Membuang barang yang masih boleh digunakan"
+      "Mengelak daripada menggunakan sumber alam"
      ],
      "b": 1,
      "u": "Mereka memanfaatkan sumber alam dengan bijak. Kita juga patut menggunakan sumber alam secara berhemah dan bersyukur."
@@ -758,7 +758,7 @@ window.BANK["s1b3"] =
      "t": "Sekolah anda mahu menubuhkan sudut arkeologi mini. Idea manakah paling berasas?",
      "p": [
       "Mengumpul artifak sebenar dari tapak berhampiran",
-      "Meletakkan gambar daripada filem fantasi",
+      "Menyalin label daripada laman web tanpa sumber",
       "Replika dengan maklumat yang disemak",
       "Menulis label tanpa menyemak fakta"
      ],
@@ -784,7 +784,7 @@ window.BANK["s1b3"] =
       "Kurang wajar, kerana bukti arkeologi boleh rosak",
       "Wajar, kerana gua tempat yang sejuk",
       "Wajar, kerana lebih ramai orang akan datang",
-      "Kurang wajar, kerana gua terlalu gelap"
+      "Kurang wajar, kerana gua jauh dari bandar"
      ],
      "b": 0,
      "u": "Unggun api, sampah dan pijakan boleh merosakkan lapisan tanah dan lukisan yang menyimpan bukti sejarah."

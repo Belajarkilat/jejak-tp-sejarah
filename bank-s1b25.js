@@ -264,7 +264,7 @@ window.BANK["s1b25"] =
      "j": "pilih",
      "t": "Penciptaan kertas pada zaman Han membantu pendidikan kerana:",
      "p": [
-      "Murid tidak perlu membaca lagi",
+      "Semua rakyat pandai membaca",
       "Guru tidak diperlukan",
       "Kitab klasik dihapuskan",
       "Buku lebih murah dihasilkan"
@@ -332,7 +332,7 @@ window.BANK["s1b25"] =
      "t": "Berdasarkan Petikan 1, mengapakah peperiksaan awam membuka peluang kepada rakyat biasa?",
      "p": [
       "Hanya keluarga diraja boleh menduduki peperiksaan",
-      "Peperiksaan itu tidak mempunyai soalan",
+      "Calon dicadangkan oleh tuan tanah",
       "Pemilihan berdasarkan kebolehan, bukan keturunan",
       "Calon dipilih secara rawak"
      ],
@@ -385,7 +385,7 @@ window.BANK["s1b25"] =
       "Rom tidak mempunyai idea sendiri",
       "Tamadun berkembang melalui penambahbaikan",
       "Yunani meniru seni bina Rom",
-      "Tiang dan lengkungan tidak berkaitan"
+      "Lengkungan mula dicipta oleh Yunani"
      ],
      "b": 1,
      "u": "Rom mengambil idea Yunani dan menambahnya dengan teknik baharu. Ini menunjukkan tamadun berkembang melalui penambahbaikan."
@@ -407,7 +407,7 @@ window.BANK["s1b25"] =
     "j": "pilih",
     "t": "Berdasarkan Petikan 1, kesimpulan manakah PALING tepat?",
     "p": [
-     "India dan China tidak mempunyai pemerintah",
+     "India dan China diperintah oleh dinasti sama",
      "China meluaskan kuasa melalui gajah perang",
      "India memilih pegawai melalui peperiksaan",
      "India: perluasan kuasa, China: pendidikan"
@@ -469,7 +469,7 @@ window.BANK["s1b25"] =
      "t": "Mengapakah kerjasama penting dalam pembinaan sesebuah tamadun, seperti Empayar Maurya dan Han?",
      "p": [
       "Pemerintah boleh membuat segalanya sendiri",
-      "Rakyat tidak perlu terlibat",
+      "Tentera sahaja yang membina tamadun",
       "Kerjasama melemahkan empayar",
       "Semua pihak perlu bekerja bersama"
      ],
@@ -517,7 +517,7 @@ window.BANK["s1b25"] =
      "t": "Rumusan paling tepat tentang ilmu pengetahuan dan sahsiah diri ialah ilmu:",
      "p": [
       "Hanya berguna untuk lulus dalam peperiksaan sahaja",
-      "Tidak mempunyai kaitan dengan tingkah laku manusia",
+      "Lebih penting daripada akhlak dan tingkah laku manusia",
       "Hanya diperlukan oleh pemerintah dan pegawai istana",
       "Membantu kita bertindak dengan bijak"
      ],

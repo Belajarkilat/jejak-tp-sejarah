@@ -514,7 +514,7 @@ window.BANK["s1b6"] =
       "Rom tidak mempunyai idea sendiri",
       "Tamadun berkembang melalui penambahbaikan",
       "Yunani meniru seni bina Rom",
-      "Tiang dan lengkungan tidak berkaitan"
+      "Lengkungan mula dicipta oleh Yunani"
      ],
      "b": 1,
      "u": "Rom mengambil idea Yunani dan menambahnya dengan teknik baharu. Ini menunjukkan tamadun berkembang melalui penambahbaikan."

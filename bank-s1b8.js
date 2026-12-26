@@ -254,7 +254,7 @@ window.BANK["s1b8"] =
      "p": [
       "Dikuasai oleh satu kabilah",
       "Mengenakan cukai yang tinggi",
-      "Hanya dibuka kepada orang kaya",
+      "Dibuka pada bulan haji sahaja",
       "Bebas daripada riba"
      ],
      "b": 3,
@@ -469,7 +469,7 @@ window.BANK["s1b8"] =
      "t": "Berdasarkan Petikan 1, apakah hubungan antara galakan khalifah dengan perkembangan ilmu?",
      "p": [
       "Sokongan pemerintah mempercepatnya",
-      "Khalifah melarang penyelidikan",
+      "Khalifah menghadkan ilmu kepada istana",
       "Ilmu berkembang tanpa sebarang sokongan",
       "Sokongan pemerintah melambatkan ilmu"
      ],
@@ -520,7 +520,7 @@ window.BANK["s1b8"] =
      "t": "Sistem zakat memberi kesan sosial kerana:",
      "p": [
       "Orang miskin semakin miskin",
-      "Golongan kaya dikecualikan",
+      "Semua orang membayar jumlah sama",
       "Negara tidak memerlukan hasil",
       "Jurang kaya dan miskin berkurang"
      ],
@@ -708,7 +708,7 @@ window.BANK["s1b8"] =
      "p": [
       "Mengutamakan satu kumpulan sahaja",
       "Mengasingkan murid mengikut kaum",
-      "Melarang perbincangan tentang budaya",
+      "Menyeragamkan budaya semua murid",
       "Menghormati hak setiap kumpulan"
      ],
      "b": 3,
@@ -745,7 +745,7 @@ window.BANK["s1b8"] =
      "j": "pilih",
      "t": "Bagaimanakah semangat Baitulhikmah boleh dihidupkan di sekolah?",
      "p": [
-      "Melarang murid membaca buku asing",
+      "Membaca karya tempatan sahaja",
       "Kelab penyelidikan murid",
       "Menghadkan perpustakaan kepada pengawas",
       "Menghafal tanpa memahami"
@@ -771,7 +771,7 @@ window.BANK["s1b8"] =
      "p": [
       "Ia menggantikan undang-undang",
       "Ia hanya untuk satu kaum",
-      "Ia tidak berkaitan dengan negara",
+      "Ia menambah hasil cukai negara",
       "Ia membentuk rakyat berakhlak"
      ],
      "b": 3,

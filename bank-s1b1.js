@@ -73,7 +73,7 @@ window.BANK["s1b1"] =
      "j": "pilih",
      "t": "Perkataan history dalam bahasa Inggeris berasal daripada perkataan Yunani historia. Apakah maksud historia?",
      "p": [
-      "Dongeng",
+      "Cerita lisan",
       "Penyelidikan",
       "Pemerintahan seorang raja",
       "Ramalan tentang masa hadapan"
@@ -487,7 +487,7 @@ window.BANK["s1b1"] =
      "p": [
       "Sumber yang dirujuk berbeza",
       "Latar belakang dan kepentingan sejarawan berbeza",
-      "Peristiwa itu tidak pernah berlaku",
+      "Semua sumber ditulis oleh saksi yang sama",
       "Tarikh peristiwa sentiasa berubah"
      ],
      "b": [
@@ -526,7 +526,7 @@ window.BANK["s1b1"] =
      "p": [
       "Supaya dapat menghafal lebih banyak nama tokoh sejarah",
       "Supaya cepat dihafal",
-      "Supaya tidak perlu merujuk sumber primer lagi selepas ini",
+      "Supaya dapat memilih tafsiran yang paling ramai penyokong",
       "Supaya penilaiannya lebih adil dan menyeluruh"
      ],
      "b": 3,
@@ -637,13 +637,13 @@ window.BANK["s1b1"] =
       "Siapa penulisnya dan adakah dia saksi peristiwa itu",
       "Bilakah sumber itu ditulis berbanding peristiwanya",
       "Berapa ramai orang yang berkongsi sumber itu dalam talian",
-      "Adakah kulit buku itu menarik"
+      "Berapa tebal buku atau laporan itu"
      ],
      "b": [
       0,
       1
      ],
-     "u": "Penulis yang menjadi saksi dan sumber yang ditulis pada masa peristiwa lebih boleh dipercayai. Jumlah perkongsian dan rupa kulit buku tidak membuktikan ketepatan."
+     "u": "Penulis yang menjadi saksi dan sumber yang ditulis pada masa peristiwa lebih boleh dipercayai. Jumlah perkongsian dan ketebalan buku tidak membuktikan ketepatan."
     },
     {
      "j": "pilih",
@@ -765,7 +765,7 @@ window.BANK["s1b1"] =
       "Menulis sejarah sekolah berdasarkan cerita seorang murid sahaja",
       "Menggunakan sejarah sekolah lain yang sama usianya",
       "Menyediakan sudut sejarah dengan dokumen, gambar dan temu bual bekas guru",
-      "Membuat poster yang cantik tanpa menyemak fakta penubuhan sekolah"
+      "Membuat poster tarikh penubuhan daripada maklumat media sosial"
      ],
      "b": 2,
      "u": "Sudut sejarah yang menggunakan dokumen dan temu bual berasaskan bukti, jadi ia mendidik dan tepat."
@@ -776,7 +776,7 @@ window.BANK["s1b1"] =
      "p": [
       "Supaya idea itu diterima tanpa perlu disemak lagi",
       "Supaya semua orang mempunyai tafsiran yang sama",
-      "Supaya idea itu tidak perlu dibincangkan dengan sesiapa",
+      "Supaya hanya sejarawan boleh melaksanakannya",
       "Supaya maklumat yang diwariskan tepat"
      ],
      "b": 3,
